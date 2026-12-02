@@ -269,6 +269,18 @@ summary:focus-visible {
 
 .get-btn:hover { filter: brightness(1.08); }
 
+/* Apple's "Download on the Mac App Store" badge, unaltered, with the clear space Apple asks for. */
+.store-badge {
+  display: inline-block;
+  line-height: 0;
+  margin-right: 0.4rem;
+}
+
+.store-badge img { display: block; height: 48px; width: auto; }
+.store-badge:hover { filter: brightness(1.15); }
+
+.get-note { flex-basis: 100%; max-width: 58ch; }
+
 .get-meta {
   font-size: 0.82rem;
   color: var(--muted);

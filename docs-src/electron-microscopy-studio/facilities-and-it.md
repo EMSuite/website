@@ -12,7 +12,7 @@ applies_to: 2.6
 | Path | How | Updates |
 |---|---|---|
 | Disk image | [Download the .dmg](https://github.com/EMSuite/Electron-Microscopy-Studio/releases/latest/download/Electron-Microscopy-Studio.dmg), drag the app to Applications | The app checks once a day; the check can be turned off in Settings |
-| Mac App Store | Install from the store page | The App Store updates it |
+| Mac App Store | [Install from the store page](https://apps.apple.com/app/id6833483438) | The App Store updates it |
 
 Needs an Apple silicon Mac with macOS 26 or later, and about 42 MB. To remove it, drag the app to the Trash.
 
