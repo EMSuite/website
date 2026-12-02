@@ -2,7 +2,7 @@
 
 Reference for the Results workspace of 4DSTEM Studio: reviewing a result, saving it to the session, comparing two saved results and exporting.
 
-Applies to 4DSTEM Studio 5.4 and later.
+Applies to 4DSTEM Studio 5.5 and later.
 <p class="lede">Results is where you review what the other workspaces made, keep it with the dataset, compare two results and export them. This page lists every control of the workspace.</p>
 
 Until you have made an image, a map or a reconstruction, the workspace reads "No Results Yet".

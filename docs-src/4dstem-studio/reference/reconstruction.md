@@ -1,7 +1,7 @@
 ---
 title: Reconstruction
 description: Reference for the Reconstruction workspace of 4DSTEM Studio: DPC and iDPC, parallax, and single-slice ptychography, with what each task needs.
-applies_to: 5.4
+applies_to: 5.5
 ---
 
 <p class="lede">Reconstruction recovers phase from the 4D scan: DPC and iDPC, parallax, and single-slice ptychography. This page says what each task is and what it needs.</p>

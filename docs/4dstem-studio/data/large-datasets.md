@@ -2,7 +2,7 @@
 
 Opening large 4D-STEM datasets in 4DSTEM Studio: crop and binning before loading, memory, and where to keep the files.
 
-Applies to 4DSTEM Studio 5.4 and later.
+Applies to 4DSTEM Studio 5.5 and later.
 <p class="lede">A 4D-STEM scan can be tens of gigabytes. Choose how much of it to load before it is loaded.</p>
 
 ## Open with Options

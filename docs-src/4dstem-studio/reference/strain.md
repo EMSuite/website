@@ -1,7 +1,7 @@
 ---
 title: Strain
 description: Reference for strain mapping in 4DSTEM Studio's Crystal Maps: the reference, the basis, the strain components and how to read the fit diagnostics.
-applies_to: 5.4
+applies_to: 5.5
 ---
 
 <p class="lede">Strain measures how the lattice at each scan position differs from a reference lattice. This page lists every control of the task, which is in the Crystal Maps workspace.</p>

@@ -2,7 +2,7 @@
 
 Reference for phase mapping in 4DSTEM Studio's Crystal Maps: the phases, the matrix, the matching settings, and how to read the phase map and its evidence.
 
-Applies to 4DSTEM Studio 5.4 and later.
+Applies to 4DSTEM Studio 5.5 and later.
 <p class="lede">Phase mapping decides, for each scan position, which of the phases you named explains its detected disks. This page lists every control of the task, which is in the Crystal Maps workspace.</p>
 
 The task is made for a matrix with precipitates. One phase is the matrix. Its reflections are removed from every pattern, and the other phases are looked for in what is left. Where too little is left, the position is the matrix.
@@ -16,7 +16,7 @@ Phase mapping works on the detected disks of the whole scan and compares distanc
 
 | Control | What it does |
 |---|---|
-| Add Phase | Adds a phase from <span class="ui">Materials Project…</span> or <span class="ui">From CIF file…</span> |
+| Add Phase… | Opens the phase sheet, the one Electron Microscopy Studio uses: search the Materials Project (no key or account is needed) or pick one of <span class="ui">My Phases</span>. A CIF file you open is kept in My Phases too, and a phase you added once works offline. |
 | The row of a phase | Its name and colour, with a button to remove it |
 | Matrix | Which of the phases is the matrix. The matrix is stated, not found. |
 | Excitation slab | Per phase: how far from the Bragg condition its reflections still count as excited, in Å⁻¹. A thin plate or a needle needs more than a bulk crystal. Empty means the default. |
@@ -78,6 +78,22 @@ Each row of the zone axis list shows the axis, the share of the disks it explain
 | Reliable above | A position is drawn as its best phase when that phase is at least this far ahead of the next one; below it the position is not indexed. Moving it redraws the map and matches nothing again. |
 | Chance match at max \|q\| | The share of random vectors the densest phase would match by chance. A match carries information only well above it. |
 | Orientations, Matrix in-plane | The size of the library used and the fitted in-plane rotation of the matrix |
+
+## Precipitate variants
+
+<span class="ui">Count variants</span> in the Precipitates section names the orientation-relationship variant of each object and counts the objects per habit direction and per variant. No relationship is built in, for any material: you type it as a paper states it. A session saved with one of the three aluminium relationships of 5.4 replays it, and warns when the matrix is not aluminium.
+
+| Control | What it does |
+|---|---|
+| Phase | With more than one precipitate phase: the one to count |
+| Relationship | Two parallel pairs, the precipitate's first, for example `(0 0 1) ∥ (1 1 0), [1 0 0] ∥ [1 -1 1]`: planes in ( ), directions in [ ]. The first pair is kept exact and the second fixes the rotation about it (orix `from_align_vectors`). Return applies it. |
+| Habit, Habit axis | <span class="ui">Needle</span> or <span class="ui">Plate</span>, and its axis as a direction of the precipitate: the needle's axis, or the plate's normal. The habit families are the distinct images of that axis in the matrix. |
+| Angle tolerance | A pixel votes for a variant only when its orientation lies this near it. Empty is half the library's in-plane step. |
+| Agreement ≥ | The least share of an object's pixels that must vote for the winning variant. Below it the object is unassigned, never forced into one. |
+| Colour by | What the objects are coloured by |
+| Clear Relationship | Takes the typed relationship out |
+
+A field that does not read is named, and the standing relationship stays.
 
 ## Warnings
 

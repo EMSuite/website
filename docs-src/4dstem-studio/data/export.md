@@ -1,10 +1,12 @@
 ---
 title: Export
 description: Exporting from 4DSTEM Studio: figures as PNG or PDF, results as data files that py4DSTEM reads, and EDS spectra, maps and tables.
-applies_to: 5.4
+applies_to: 5.5
 ---
 
 <p class="lede">Figures for a paper, and the numbers behind them for further work.</p>
+
+The HDF5 exports of the File menu (the data and bundle files, the session file and the preprocessed datacube) also land on drives that cannot do exclusive renames or file locking, such as exFAT, FAT and many network shares: the file is built on this Mac and copied onto the drive. A failed or cancelled write leaves the destination as it was.
 
 ## Figures
 

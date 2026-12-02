@@ -93,7 +93,7 @@
     <article class="doc">
       <p class="kicker">4DSTEM Studio · Help</p>
       <h1>Troubleshooting</h1>
-      <p class="docs-applies">Applies to 4DSTEM Studio 5.4 and later</p>
+      <p class="docs-applies">Applies to 4DSTEM Studio 5.5 and later</p>
 <p class="lede">The app says what is wrong in its own words. This page lists those messages and what to do about each.</p>
 
 <h2 id="a-file-does-not-open">A file does not open</h2>
@@ -125,7 +125,7 @@
 </tr>
 <tr>
 <td>Origin: "Spot pattern" or "Centre of mass scattered"</td>
-<td>The strong disks of a crystal pull the centre of mass off the beam. Run <span class="ui">Detect All Disks</span> in Bragg Disks, then <span class="ui">Origin from Bragg Peaks</span> in Prepare. Check afterwards that the Bragg vector map shows sharp spots.</td>
+<td>The strong disks of a crystal pull the centre of mass off the beam. The row reads Flagged. Press <span class="ui">Origin from Bragg Peaks</span> in Prepare: it detects the disks first when there is no current detection. Check afterwards that the Bragg vector map shows sharp spots.</td>
 </tr>
 <tr>
 <td>Origin: "Beam stop over the direct beam"</td>
@@ -197,12 +197,15 @@
 <h2 id="updates">Updates</h2>
 <p>The app checks once a day whether a newer version exists. To check now, choose <span class="ui">Check for Updates…</span> in the app menu. To turn the daily check off, clear <span class="ui">Settings › General › Check for updates automatically</span>.</p>
 <p>If an update does not install, download the current disk image from the <a href="/">4DSTEM Studio page</a> and replace the app in Applications. Your settings, recent datasets and sessions stay.</p>
+<h2 id="a-phase-search-finds-nothing">A phase search finds nothing</h2>
+<p><span class="ui">Add Phase…</span> searches the Materials Project, which needs an internet connection and no key. Without a connection, pick one of <span class="ui">My Phases</span> or open a CIF file: a phase added once works offline. A personal key is optional, in <span class="ui">Settings › Materials Project</span>.</p>
 <h2 id="an-agent-cannot-connect">An agent cannot connect</h2>
 <ol>
 <li>Open <span class="ui">Settings › Agents</span> and turn on <span class="ui">Let agents on this Mac look at open windows</span>.</li>
 <li>Read <span class="ui">Status</span>. "On (port 47811), no agent has asked yet" means the app is listening and the agent has not reached it. "Could not open:" is followed by the reason. The port in the status is the one the app uses; it takes another when 47811 is in use.</li>
 <li>Click <span class="ui">Copy Connection Command</span> and paste it into Terminal once. The command holds the token; an agent set up with an older token is refused after <span class="ui">New Token</span>.</li>
 </ol>
+<p><strong>A script waits on a run.</strong> Every tool that starts a run answers a run id, and the window's <code>operation.last_run</code> gives its state, its error and how long it took. <code>ready</code> on the disks says whether they belong to the scan position now selected. An export is written before the tool answers, so a failed write comes back as the tool's error.</p>
 <p><strong>The agent can look but not act.</strong> Tools that change something need <span class="ui">Let agents run analyses</span>, which is off by default.</p>
 <p><strong>The agent is on another computer.</strong> The app answers only on the Mac it runs on. Run the agent on the same Mac.</p>
 <h2 id="something-else">Something else</h2>

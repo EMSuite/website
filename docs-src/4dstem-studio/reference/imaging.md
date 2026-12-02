@@ -1,7 +1,7 @@
 ---
 title: Imaging
 description: Reference for the Imaging workspace of 4DSTEM Studio: virtual images with detector shapes and presets, diffraction from a scan region, diffraction groups.
-applies_to: 5.4
+applies_to: 5.5
 ---
 
 <p class="lede">Imaging turns the scan into pictures: a virtual image from a detector you draw, and the diffraction of a region you choose. This page lists every control of its two tasks.</p>

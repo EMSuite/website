@@ -2,7 +2,7 @@
 
 Install 4DSTEM Studio on an Apple silicon Mac: requirements, download, updating and removing the app.
 
-Applies to 4DSTEM Studio 5.4 and later.
+Applies to 4DSTEM Studio 5.5 and later.
 <p class="lede">The app is free. It needs no Python, no other runtime and no account.</p>
 
 ## What you need
@@ -26,6 +26,8 @@ The app starts with a welcome screen. [First look](/docs/4dstem-studio/first-loo
 ## Update
 
 The app looks for a new version once a day and offers it when there is one. To look now, choose <span class="ui">Check for Updates…</span> in the app menu.
+
+From 5.5.0 on, an update that finds the app still named mac4DSTEM.app renames it to 4DSTEM Studio.app; the first update after 5.5.0 does it. The settings, the session files and the bundle id stay the same.
 
 Looking for an update asks mac4dstem.com which version is current. Nothing else is sent; see [Privacy](/privacy.html).
 

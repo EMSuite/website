@@ -1,7 +1,7 @@
 ---
 title: File formats
 description: The 4D-STEM file formats 4DSTEM Studio opens, the companion files some of them need, and what the app says when it refuses a file.
-applies_to: 5.4
+applies_to: 5.5
 ---
 
 <p class="lede">What opens, what a format needs beside its main file, and what the app tells you when it refuses one.</p>

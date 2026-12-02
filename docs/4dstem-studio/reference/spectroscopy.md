@@ -2,7 +2,7 @@
 
 Reference for the Spectroscopy workspace of 4DSTEM Studio: EDS maps, elements, regions, quantification, fitting and the exports.
 
-Applies to 4DSTEM Studio 5.4 and later.
+Applies to 4DSTEM Studio 5.5 and later.
 <p class="lede">Spectroscopy works on an EDS spectrum image, alone or beside the 4D scan of the same area. This page lists every control of its EDS tool.</p>
 
 The workspace needs a spectrum image. Open one with <span class="ui">Open Spectrum Image…</span>. The window then shows the element maps, the spectrum of the selected region below them, and the results beside the spectrum. <span class="ui">Quantify</span> in the header fits the spectrum of the region.
@@ -58,7 +58,7 @@ When the absorption correction cannot be applied, the inspector says "Absorption
 | Estimator | <span class="ui">Least squares</span>, <span class="ui">Poisson ML</span> | How the model is fitted to the counts |
 | σ_k | % | The relative uncertainty of a computed k-factor. It is carried into the uncertainties of the composition. |
 | Poly order | 0 to 8 | With the polynomial continuum: its order |
-| Lock energy axis | off, on | On: the energy offset, gain and peak width are not refined on the pooled spectrum |
+| Lock energy axis | off, on | On: the energy offset, gain and peak width are not refined on the pooled spectrum. Off: the refinement reads the spectrum from 0.6 keV, so the C and O K lines do not tilt the gain. |
 | Fit to | keV | The upper end of the fitted range. Empty means the default: the end of the axis or the beam energy, but at most 20 keV. |
 
 ## Results

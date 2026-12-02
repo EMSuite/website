@@ -1,7 +1,7 @@
 ---
 title: The window
 description: The parts of the 4DSTEM Studio window: sidebar and workspaces, the two image panes, the inspector, the bottom pane, the menus and their keyboard shortcuts.
-applies_to: 5.4
+applies_to: 5.5
 ---
 
 <p class="lede">One window per dataset. The sidebar lists the workspaces in the order an analysis usually takes.</p>
@@ -57,6 +57,10 @@ Some results update while you drag, such as a virtual image. Others are computed
 | File › Export Result PNG… | <kbd>⇧⌘E</kbd> |
 | File › Export Diffraction PNG… | <kbd>⌥⌘E</kbd> |
 | Show or hide the sidebar | <kbd>⌃⌘S</kbd> |
+
+## Help
+
+<span class="ui">Help › 4DSTEM Studio Help</span> (<kbd>⌘?</kbd>) opens the documentation, and <span class="ui">Tutorials</span> the step-by-step tasks. The welcome window links the tutorials too.
 
 ## Settings
 

@@ -5,8 +5,31 @@
   <id>https://mac4dstem.com/releases.atom</id>
   <link rel="self" type="application/atom+xml" href="https://mac4dstem.com/releases.atom"/>
   <link rel="alternate" type="text/html" href="https://mac4dstem.com/suite/releases.html"/>
-  <updated>2026-11-28T00:00:00Z</updated>
+  <updated>2026-12-02T20:17:05Z</updated>
   <author><name>EMSuite</name></author>
+  <entry>
+    <title>4DSTEM Studio 5.5.0</title>
+    <link rel="alternate" type="text/html" href="https://github.com/EMSuite/4DSTEM-Studio/releases/tag/v5.5.0"/>
+    <id>https://github.com/EMSuite/4DSTEM-Studio/releases/tag/v5.5.0</id>
+    <updated>2026-12-02T20:17:05Z</updated>
+    <category term="4DSTEM Studio"/>
+    <summary type="text">Version 5.5.0
+
+• Spot patterns: when the centre-of-mass origin scatters, as it does on patterns with bright Bragg disks, the Origin row says Flagged instead of Measured, and Origin from Bragg Peaks fixes it in one step.
+• Clearer origin, probe and help texts throughout the Prepare workspace.
+• Precipitate variants for any material: give any phase and type the orientation relationship as your paper states it. Built-in aluminium-only relationships are gone; old sessions replay with the same numbers.
+• Add Phase opens the shared phase library, the same one Electron Microscopy Studio uses.
+• Exports from the File menu now work on exFAT drives.
+• EDS: the energy-axis refinement starts at 0.6 keV, so carbon and oxygen peaks no longer tilt the gain. Quantification results can change slightly.
+• The agent door reports each run's outcome and numbers, so scripts can wait for results.</summary>
+  </entry>
+  <entry>
+    <title>EMSuiteUI 0.22.1</title>
+    <link rel="alternate" type="text/html" href="https://github.com/EMSuite/EMSuiteUI/releases/tag/0.22.1"/>
+    <id>https://github.com/EMSuite/EMSuiteUI/releases/tag/0.22.1</id>
+    <updated>2026-12-02T00:00:00Z</updated>
+    <summary type="text">EMSuiteUI 0.22.1: the changes are in its CHANGELOG (https://github.com/EMSuite/EMSuiteUI/blob/0.22.1/CHANGELOG.md).</summary>
+  </entry>
   <entry>
     <title>SpectroKit 0.18.0</title>
     <link rel="alternate" type="text/html" href="https://github.com/EMSuite/SpectroKit/releases/tag/0.18.0"/>

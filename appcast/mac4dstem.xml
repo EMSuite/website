@@ -4,16 +4,22 @@
     <title>4DSTEM Studio</title>
     <link>https://mac4dstem.com/</link>
     <item>
-      <title>4DSTEM Studio 5.4.3</title>
-      <pubDate>Wed, 18 Nov 2026 21:02:06 GMT</pubDate>
-      <sparkle:version>5.4.3</sparkle:version>
-      <sparkle:shortVersionString>5.4.3</sparkle:shortVersionString>
+      <title>4DSTEM Studio 5.5.0</title>
+      <pubDate>Wed, 02 Dec 2026 20:17:05 GMT</pubDate>
+      <sparkle:version>5.5.0</sparkle:version>
+      <sparkle:shortVersionString>5.5.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <sparkle:fullReleaseNotesLink>https://github.com/EMSuite/4DSTEM-Studio/releases/tag/v5.4.3</sparkle:fullReleaseNotesLink>
-      <description sparkle:format="plain-text">Version 5.4.3 is a maintenance release.
+      <sparkle:fullReleaseNotesLink>https://github.com/EMSuite/4DSTEM-Studio/releases/tag/v5.5.0</sparkle:fullReleaseNotesLink>
+      <description sparkle:format="plain-text">Version 5.5.0
 
-• The download from mac4dstem.com is now named 4DSTEM Studio, like the App Store version. Settings and recent datasets carry over, and in-app updates keep working; a copy that updates itself keeps its old file name in Applications for now.</description>
-      <enclosure url="https://github.com/EMSuite/4DSTEM-Studio/releases/download/v5.4.3/4DSTEM-Studio-5.4.3.dmg" type="application/octet-stream" sparkle:edSignature="4Uuw+2+XFHsqfzh0xKmfp6McJQ2ol12MUQItBXRQHX8gmQ8PfbfTsM1PpXkuEcjOf4Ts6WWcUCwxZTVzDJW3AQ==" length="19899454"/>
+• Spot patterns: when the centre-of-mass origin scatters, as it does on patterns with bright Bragg disks, the Origin row says Flagged instead of Measured, and Origin from Bragg Peaks fixes it in one step.
+• Clearer origin, probe and help texts throughout the Prepare workspace.
+• Precipitate variants for any material: give any phase and type the orientation relationship as your paper states it. Built-in aluminium-only relationships are gone; old sessions replay with the same numbers.
+• Add Phase opens the shared phase library, the same one Electron Microscopy Studio uses.
+• Exports from the File menu now work on exFAT drives.
+• EDS: the energy-axis refinement starts at 0.6 keV, so carbon and oxygen peaks no longer tilt the gain. Quantification results can change slightly.
+• The agent door reports each run's outcome and numbers, so scripts can wait for results.</description>
+      <enclosure url="https://github.com/EMSuite/4DSTEM-Studio/releases/download/v5.5.0/4DSTEM-Studio-5.5.0.dmg" type="application/octet-stream" sparkle:edSignature="KFml9MY2lakBesMj19T/adhjtx2m5jweuBAQbSJX3Ospw2nWdsD3ihz3DvSFRISxg7/dMn410zYWshJPRHvWDQ==" length="21607807"/>
     </item>
   </channel>
 </rss>

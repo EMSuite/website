@@ -1,7 +1,7 @@
 ---
 title: Bragg Disks
 description: Reference for the Bragg Disks workspace of 4DSTEM Studio: the probe kernel, the detector, every disk detection setting with its default, and the counts.
-applies_to: 5.4
+applies_to: 5.5
 ---
 
 <p class="lede">Bragg Disks finds the diffraction disks in every pattern. This page lists every control of its inspector under the name the app shows.</p>
@@ -13,7 +13,7 @@ The detector correlates each pattern with a probe kernel and keeps the correlati
 | Control | What it does |
 |---|---|
 | Source | Where the kernel comes from: <span class="ui">Synthetic</span> (a disk of the probe radius), <span class="ui">Current CBED / ROI</span> (the pattern on screen), <span class="ui">File's probe</span> (a probe stored in the file) or <span class="ui">Vacuum scan…</span> (a separate scan without a sample) |
-| Probe radius | The radius the synthetic kernel is built at, in detector pixels. Empty until <span class="ui">Calibrate Origin</span> measures it. A typed value replaces the measured one. |
+| Probe radius | The radius the synthetic kernel is built at, in detector pixels. Empty until <span class="ui">Calibrate Origin</span> measures it. A typed value replaces the measured one. With the convergence angle and the voltage typed in Prepare, a typed radius more than 20 % off the expected one is flagged there. |
 | Measured kernel mode | <span class="ui">Flat</span> uses the probe as it is: py4DSTEM's recommendation for bullseye and other structured probes, and it needs no radius. <span class="ui">Sigmoid trench</span> subtracts a disk whose edge falls smoothly to zero between the probe radius and twice it, so the kernel sums to zero, has a negative trench around the probe, and the correlation responds to the disk edge (py4DSTEM's `sigmoid` kernel). It is only as good as the probe radius. |
 | Build Kernel | Builds the kernel from the chosen source |
 | Kernel | The kernel in use: its source, its mode and its radius |

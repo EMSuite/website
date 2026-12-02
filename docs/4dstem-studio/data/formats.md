@@ -2,7 +2,7 @@
 
 The 4D-STEM file formats 4DSTEM Studio opens, the companion files some of them need, and what the app says when it refuses a file.
 
-Applies to 4DSTEM Studio 5.4 and later.
+Applies to 4DSTEM Studio 5.5 and later.
 <p class="lede">What opens, what a format needs beside its main file, and what the app tells you when it refuses one.</p>
 
 ## What opens

@@ -93,7 +93,7 @@
     <article class="doc">
       <p class="kicker">4DSTEM Studio · Reference</p>
       <h1>Phase mapping</h1>
-      <p class="docs-applies">Applies to 4DSTEM Studio 5.4 and later</p>
+      <p class="docs-applies">Applies to 4DSTEM Studio 5.5 and later</p>
 <p class="lede">Phase mapping decides, for each scan position, which of the phases you named explains its detected disks. This page lists every control of the task, which is in the Crystal Maps workspace.</p>
 
 <p>The task is made for a matrix with precipitates. One phase is the matrix. Its reflections are removed from every pattern, and the other phases are looked for in what is left. Where too little is left, the position is the matrix.</p>
@@ -112,8 +112,8 @@
 </thead>
 <tbody>
 <tr>
-<td>Add Phase</td>
-<td>Adds a phase from <span class="ui">Materials Project…</span> or <span class="ui">From CIF file…</span></td>
+<td>Add Phase…</td>
+<td>Opens the phase sheet, the one Electron Microscopy Studio uses: search the Materials Project (no key or account is needed) or pick one of <span class="ui">My Phases</span>. A CIF file you open is kept in My Phases too, and a phase you added once works offline.</td>
 </tr>
 <tr>
 <td>The row of a phase</td>
@@ -312,6 +312,47 @@
 </tr>
 </tbody>
 </table></div>
+<h2 id="precipitate-variants">Precipitate variants</h2>
+<p><span class="ui">Count variants</span> in the Precipitates section names the orientation-relationship variant of each object and counts the objects per habit direction and per variant. No relationship is built in, for any material: you type it as a paper states it. A session saved with one of the three aluminium relationships of 5.4 replays it, and warns when the matrix is not aluminium.</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Control</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Phase</td>
+<td>With more than one precipitate phase: the one to count</td>
+</tr>
+<tr>
+<td>Relationship</td>
+<td>Two parallel pairs, the precipitate's first, for example <code>(0 0 1) ∥ (1 1 0), [1 0 0] ∥ [1 -1 1]</code>: planes in ( ), directions in [ ]. The first pair is kept exact and the second fixes the rotation about it (orix <code>from_align_vectors</code>). Return applies it.</td>
+</tr>
+<tr>
+<td>Habit, Habit axis</td>
+<td><span class="ui">Needle</span> or <span class="ui">Plate</span>, and its axis as a direction of the precipitate: the needle's axis, or the plate's normal. The habit families are the distinct images of that axis in the matrix.</td>
+</tr>
+<tr>
+<td>Angle tolerance</td>
+<td>A pixel votes for a variant only when its orientation lies this near it. Empty is half the library's in-plane step.</td>
+</tr>
+<tr>
+<td>Agreement ≥</td>
+<td>The least share of an object's pixels that must vote for the winning variant. Below it the object is unassigned, never forced into one.</td>
+</tr>
+<tr>
+<td>Colour by</td>
+<td>What the objects are coloured by</td>
+</tr>
+<tr>
+<td>Clear Relationship</td>
+<td>Takes the typed relationship out</td>
+</tr>
+</tbody>
+</table></div>
+<p>A field that does not read is named, and the standing relationship stays.</p>
 <h2 id="warnings">Warnings</h2>
 <div class="tablewrap"><table>
 <thead>
