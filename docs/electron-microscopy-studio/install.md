@@ -15,6 +15,10 @@ Applies to Electron Microscopy Studio 2.6 and later.
 
 ## Install
 
+**From the Mac App Store.** [Open the store page](https://apps.apple.com/app/id6833483438) and click Get. The App Store updates the app. The store version follows each release once Apple has reviewed it, so it can be a version behind.
+
+**From the disk image**, which is always the latest release:
+
 1. [Download the disk image](https://github.com/EMSuite/Electron-Microscopy-Studio/releases/latest/download/Electron-Microscopy-Studio.dmg).
 2. Open it and drag the app to your Applications folder.
 3. Open the app from Applications. It is signed and notarized, so macOS opens it without a security warning.
