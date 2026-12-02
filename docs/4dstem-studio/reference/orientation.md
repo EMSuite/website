@@ -2,7 +2,7 @@
 
 Reference for orientation mapping in 4DSTEM Studio's Crystal Maps: the area, the phase model, quality levels, the engine, the Q scale and the display modes.
 
-Applies to 4DSTEM Studio 5.4 and later.
+Applies to 4DSTEM Studio 5.5 and later.
 <p class="lede">Orientation matches the detected disks at each scan position against templates of one crystal and maps the orientation that fits best. This page lists every control of the task, which is in the Crystal Maps workspace.</p>
 
 Orientation works on the detected disks of the whole scan. Run <span class="ui">Detect All Disks</span> in Bragg Disks first, and choose a phase model. When the detection settings change afterwards, the task asks you to run <span class="ui">Detect All Disks</span> again.
@@ -31,8 +31,7 @@ The phase model is the crystal the patterns are matched against. You choose it; 
 | Control | What it does |
 |---|---|
 | Phase model | The crystal to match: one from the built-in library, one you imported, or a custom cell |
-| Materials Project… | Imports a structure by its Materials Project id |
-| Import CIF… | Imports a structure from a CIF file |
+| Add Phase… | Opens the phase sheet, the one Electron Microscopy Studio uses: search the Materials Project (no key or account is needed) or pick one of <span class="ui">My Phases</span>. A CIF file you open is kept in My Phases too. |
 | Symmetry | The symmetry of the chosen model, for example cubic m-3m or hexagonal 6/mmm |
 | Source | Where the model comes from: <span class="ui">Imported CIF</span>, <span class="ui">Materials Project</span> with its id, <span class="ui">Built-in library</span> or <span class="ui">Custom cell</span> |
 | Element, Structure, a | With a custom cell: the element, the cubic structure and the lattice parameter in Å |

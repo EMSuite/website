@@ -1,7 +1,7 @@
 ---
 title: First look
 description: See a first virtual image in 4DSTEM Studio within minutes, using the demo dataset that comes with the app.
-applies_to: 5.4
+applies_to: 5.5
 ---
 
 <p class="lede">From the welcome screen to a virtual image in a few minutes, with the demo dataset that comes with the app. No download needed.</p>

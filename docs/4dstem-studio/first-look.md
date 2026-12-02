@@ -2,7 +2,7 @@
 
 See a first virtual image in 4DSTEM Studio within minutes, using the demo dataset that comes with the app.
 
-Applies to 4DSTEM Studio 5.4 and later.
+Applies to 4DSTEM Studio 5.5 and later.
 <p class="lede">From the welcome screen to a virtual image in a few minutes, with the demo dataset that comes with the app. No download needed.</p>
 
 ## Open the demo

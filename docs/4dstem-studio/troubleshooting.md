@@ -2,7 +2,7 @@
 
 Answers to common problems in 4DSTEM Studio: files that do not open, folder access, large datasets, calibration, disk detection, updates and the agent door.
 
-Applies to 4DSTEM Studio 5.4 and later.
+Applies to 4DSTEM Studio 5.5 and later.
 <p class="lede">The app says what is wrong in its own words. This page lists those messages and what to do about each.</p>
 
 ## A file does not open
@@ -38,7 +38,7 @@ The <span class="ui">Prepare</span> workspace lists each part of the calibration
 | The verdict or the row says | What to do |
 |---|---|
 | A part is <span class="ui">Not set</span> | Measure it in Prepare, or type the value if you know it. The voltage and the pixel sizes come from the file when it carries them. |
-| Origin: "Spot pattern" or "Centre of mass scattered" | The strong disks of a crystal pull the centre of mass off the beam. Run <span class="ui">Detect All Disks</span> in Bragg Disks, then <span class="ui">Origin from Bragg Peaks</span> in Prepare. Check afterwards that the Bragg vector map shows sharp spots. |
+| Origin: "Spot pattern" or "Centre of mass scattered" | The strong disks of a crystal pull the centre of mass off the beam. The row reads Flagged. Press <span class="ui">Origin from Bragg Peaks</span> in Prepare: it detects the disks first when there is no current detection. Check afterwards that the Bragg vector map shows sharp spots. |
 | Origin: "Beam stop over the direct beam" | Set the origin method to Friedel when the row suggests it; otherwise set the origin by hand. |
 | Origin: "exceeds probe radius; recalibrate before quantitative use" | The fit moved further than the probe is wide. Run <span class="ui">Calibrate Origin</span> again after checking the probe radius. |
 | Origin: "Window pull … (the window is mostly background…)" | The fit window holds little signal. The maps are fine for finding features; do not quote their numbers. |
@@ -78,11 +78,17 @@ The app checks once a day whether a newer version exists. To check now, choose <
 
 If an update does not install, download the current disk image from the [4DSTEM Studio page](/) and replace the app in Applications. Your settings, recent datasets and sessions stay.
 
+## A phase search finds nothing
+
+<span class="ui">Add Phase…</span> searches the Materials Project, which needs an internet connection and no key. Without a connection, pick one of <span class="ui">My Phases</span> or open a CIF file: a phase added once works offline. A personal key is optional, in <span class="ui">Settings › Materials Project</span>.
+
 ## An agent cannot connect
 
 1. Open <span class="ui">Settings › Agents</span> and turn on <span class="ui">Let agents on this Mac look at open windows</span>.
 2. Read <span class="ui">Status</span>. "On (port 47811), no agent has asked yet" means the app is listening and the agent has not reached it. "Could not open:" is followed by the reason. The port in the status is the one the app uses; it takes another when 47811 is in use.
 3. Click <span class="ui">Copy Connection Command</span> and paste it into Terminal once. The command holds the token; an agent set up with an older token is refused after <span class="ui">New Token</span>.
+
+**A script waits on a run.** Every tool that starts a run answers a run id, and the window's `operation.last_run` gives its state, its error and how long it took. `ready` on the disks says whether they belong to the scan position now selected. An export is written before the tool answers, so a failed write comes back as the tool's error.
 
 **The agent can look but not act.** Tools that change something need <span class="ui">Let agents run analyses</span>, which is off by default.
 

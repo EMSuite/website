@@ -1,7 +1,7 @@
 ---
 title: Prepare
 description: Reference for the Prepare workspace of 4DSTEM Studio: every calibration step and control, what it unlocks, the signals the app shows and how to read them.
-applies_to: 5.4
+applies_to: 5.5
 ---
 
 <p class="lede">Prepare is where the dataset is calibrated. This page lists every control of its inspector under the name the app shows.</p>
@@ -9,6 +9,8 @@ applies_to: 5.4
 ## Calibration
 
 The <span class="ui">Calibration</span> section lists five steps and the voltage. Each row shows its state (<span class="ui">Not set</span>, <span class="ui">From file</span>, <span class="ui">Measured</span>, <span class="ui">Manual</span>, <span class="ui">From session</span> or <span class="ui">Not quantitative</span>) and has the action that sets it.
+
+On a spot pattern whose strong disks pull the centre of mass off the beam, the Origin row reads <span class="ui">Flagged</span> (in orange) instead of <span class="ui">Measured</span>, and <span class="ui">Origin from Bragg Peaks</span> sits on the row. It runs <span class="ui">Detect All Disks</span> first when no current detection exists, which is py4DSTEM's route: find the Bragg disks, then measure and fit the origin. A <span class="ui">Convergence</span> field (mrad) beside the voltage gives the expected probe radius, α / λ / Q pixel size. A typed radius more than 20 % off it is flagged; a measured radius is the data's own and is never flagged.
 
 | Step | What it unlocks | How it is set |
 |---|---|---|

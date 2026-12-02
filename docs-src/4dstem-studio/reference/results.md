@@ -1,7 +1,7 @@
 ---
 title: Results
 description: Reference for the Results workspace of 4DSTEM Studio: reviewing a result, saving it to the session, comparing two saved results and exporting.
-applies_to: 5.4
+applies_to: 5.5
 ---
 
 <p class="lede">Results is where you review what the other workspaces made, keep it with the dataset, compare two results and export them. This page lists every control of the workspace.</p>

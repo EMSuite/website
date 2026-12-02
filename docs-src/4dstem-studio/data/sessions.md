@@ -1,7 +1,7 @@
 ---
 title: Sessions
 description: How 4DSTEM Studio saves your work on a dataset in a session file beside it, what the Dataset menu does, and how results stay reproducible.
-applies_to: 5.4
+applies_to: 5.5
 ---
 
 <p class="lede">Your work on a dataset is kept in a session file beside it. The dataset itself is never changed.</p>
