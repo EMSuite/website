@@ -25,7 +25,7 @@ Needs an Apple silicon Mac with macOS 26 or later, and about 42 MB. To remove it
 
 - **Update check** (disk image only): once a day it reads a small feed from mac4dstem.com, with no system profile. An update you accept is downloaded from GitHub.
 - **Agent access**: off by default. When a person turns it on in Settings, the app listens on this Mac's loopback address only, and answers only requests that carry its token.
-- **Phase search**: <span class="ui">Add Phase…</span> asks the Materials Project for crystal structures. It starts only when a person searches, and sends the elements, formula or entry id typed, and the person's own API key if they saved one. A phase added once works offline, and a CIF file needs no connection. Nothing else leaves the Mac.
+- **Phase search**: <span class="ui">Add Phase…</span> and <span class="ui">Find Phases…</span> get crystal structures from the Materials Project. The app contacts it only when a person searches, opens or adds an entry, or tests an API key in Settings. It sends the elements or formula typed (Find Phases can take the elements from the EDS room), the entry's id, and the person's own API key if they saved one or test one. A phase added once works offline, and a CIF file needs no connection. Nothing else leaves the Mac.
 
 ## Licence and reports
 

@@ -50,9 +50,17 @@
 
       <p>
         4DSTEM Studio and Electron Microscopy Studio collect no data. Everything runs on your Mac. There are no accounts,
-        no analytics, and nothing is sent to me. One exception is the Materials Project lookup
-        in 4DSTEM Studio, which you start yourself and which sends your own API key and the material ID
-        to materialsproject.org.
+        no analytics, and nothing is sent to me.
+      </p>
+
+      <p>
+        Both apps can look up crystal structures at the Materials Project (materialsproject.org), a public
+        database. This happens only when you search for a phase, open or add an entry, or test an API key in
+        Settings. A search sends the elements or formula you typed; in Electron Microscopy Studio, Find Phases
+        can also take the elements from your EDS result. Fetching a structure sends the number of its entry,
+        and your own API key if you saved one. Testing a key sends that key and the
+        number of one fixed entry (silicon). Like any web request, each also carries technical details such as your
+        IP address, the app's name and version, your macOS version and your preferred languages. Your files are never sent.
       </p>
 
       <p>
