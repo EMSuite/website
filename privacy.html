@@ -55,10 +55,11 @@
 
       <p>
         Both apps can look up crystal structures at the Materials Project (materialsproject.org), a public
-        database. This happens only when you search for a phase or add one. The app then sends the elements or
-        formula you typed, the elements a phase search takes from your EDS result, or the number of the entry
-        you picked, and your own API key if you saved one in Settings. Like any web request it also carries
-        your IP address. Your files are never sent.
+        database. This happens only when you search for a phase, open or add an entry, or test an API key in
+        Settings. A search sends the elements or formula you typed; in Electron Microscopy Studio, Find Phases
+        can also take the elements from your EDS result. Fetching a structure sends the number of its entry,
+        and your own API key if you saved one. Testing a key sends that key. Like any web request, each also
+        carries your IP address. Your files are never sent.
       </p>
 
       <p>

@@ -30,7 +30,7 @@ Each part of a workspace needs its own kind of data. A dimmed one says why when 
 
 ## A phase search finds nothing
 
-<span class="ui">Add Phase…</span> asks the Materials Project, which needs an internet connection. Without one, open a CIF file in the same sheet: a phase added once, from either source, works offline. The search sends the elements, the formula or the entry id you type, and your own API key if you saved one in <span class="ui">Settings › Materials Project</span>.
+<span class="ui">Add Phase…</span> asks the Materials Project, which needs an internet connection. Without one, open a CIF file in the same sheet: a phase added once, from either source, works offline. It sends the elements, the formula or the entry id you type, and your own API key if you saved one in <span class="ui">Settings › Materials Project</span>.
 
 ## The image has no scale
 

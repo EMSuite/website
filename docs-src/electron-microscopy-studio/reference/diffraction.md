@@ -66,7 +66,7 @@ The phases are the crystals your pattern is indexed against and simulated from. 
 | q max | How far out reflections are listed for indexing, in Å⁻¹ (no 2π) |
 | Tolerance | How far a measured q may be from a listed one to count as that reflection, in percent of q |
 
-The Materials Project search sends only what you typed, when you press Search. Without a network, open your own CIF files.
+Add Phase searches the Materials Project as you type and sends only what you typed. Find Phases sends the elements in its field, which can come from the EDS room, when you press Search. Without a network, open your own CIF files.
 
 ## Index
 
